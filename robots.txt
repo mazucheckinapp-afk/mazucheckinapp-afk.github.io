@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mazucheckinapp-afk.github.io/mazu-checkin/sitemap.xml
